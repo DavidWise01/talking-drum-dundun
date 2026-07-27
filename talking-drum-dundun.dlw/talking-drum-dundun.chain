@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 498
 slug  : talking-drum-dundun
 seal  : 605d7db4affe39f4ec376a512c7a15980d62145913647d3a933355125dac4694
-prev  : 863b7db909cee701e7cf470141faced78aaa05134e88fff4f01467d02b7bb180
-link  : 378561be7f429bf395e8233fa822a2ffd5bec38ee6720f03ec1274ab933389fa
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : 948780658a65a2c0217f2e1ba94734df63e3bbdb92815f5719fa078d25174656
+link  : c888301e1506f3ad06d4272099c3e7cb079a22162f61a433266a279c6eaa49a6
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
